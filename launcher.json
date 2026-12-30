@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "brand": {
+    "name": "GenoRivals"
+  },
+  "colors": {
+    "accent": "#FFD400",
+    "accentDark": "#F2A900"
+  },
+  "links": [
+    { "label": "Website", "url": "https://genorivals.duckdns.org" }
+  ],
+  "account": {
+    "forgotPasswordUrl": "https://genorivals.duckdns.org/forgot-password"
+  },
+  "news": {
+    "title": "News",
+    "items": []
+  },
+  "changelog": {
+    "title": "Changelog",
+    "items": []
+  }
+}
